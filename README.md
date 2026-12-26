@@ -198,10 +198,3 @@ If you like this project:
 📢 Share it with others  
 
 ---
-
-# 👨‍💻 Author
-
-**Raj Mane**
-
-GitHub:  
-https://github.com/RAJ-MANE
